@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Regression]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="TestComponents.Listeners"/>
+  </listeners>
+  <test thread-count="5" parallel="classes" name="Login(failed)" verbose="0">
+    <classes>
+      <class name="tests.SubmitOrder">
+        <methods>
+          <include name="userLoginForvalid"/>
+          <include name="openApplication"/>
+          <include name="loginForInvalid"/>
+          <include name="logout"/>
+        </methods>
+      </class> <!-- tests.SubmitOrder -->
+    </classes>
+  </test> <!-- Login(failed) -->
+</suite> <!-- Failed suite [Regression] -->
