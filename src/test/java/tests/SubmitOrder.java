@@ -1,4 +1,3 @@
-
 package tests;
 
 import java.io.IOException;
@@ -13,7 +12,7 @@ import TestComponents.BasetestPra;
 import pageObject.LoginPage;
 
 public class SubmitOrder extends BasetestPra {
-    //submitOrder class
+    //submitOrder classes
 	public LoginPage loginpage;
 	
 	@Test
