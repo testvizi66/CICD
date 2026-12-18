@@ -12,7 +12,7 @@ import TestComponents.BasetestPra;
 import pageObject.LoginPage;
 
 public class SubmitOrder extends BasetestPra {
-    //submitOrder classes
+    //submitOrder class
 	public LoginPage loginpage;
 	
 	@Test
