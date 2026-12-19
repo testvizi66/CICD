@@ -81,6 +81,10 @@
           <suiteXmlFiles>
             <suiteXmlFile>TestSuites/testng.xml</suiteXmlFile>
           </suiteXmlFiles>
+          <!-- ADD THIS -->
+                        <systemPropertyVariables>
+                            <user.timezone>Asia/Kolkata</user.timezone>
+                        </systemPropertyVariables>
         </configuration>
       </plugin>
       </plugins>
@@ -101,6 +105,10 @@
           <includes>
             <include>**/TestNGTestRunner.java</include>
           </includes>
+         <!-- ADD THIS -->
+                        <systemPropertyVariables>
+                            <user.timezone>Asia/Kolkata</user.timezone>
+                        </systemPropertyVariables>         
         </configuration>
       </plugin>
       </plugins>
